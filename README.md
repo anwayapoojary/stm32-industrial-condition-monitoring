@@ -81,6 +81,3 @@ Observed Wokwi serial rows are included in evidence/wokwi_serial_capture.csv, ma
 
 The analog input is a potentiometer, not a calibrated vibration or temperature sensor. Nominal reference voltage is assumed. UART output is streamed rather than stored on-device; logging requires capturing the serial output. OLED NACK detection checks address acknowledgment, not screen correctness; initial OLED failure requires reset to initialize the screen. A bus stuck low may block Wire operations. In real hardware, add timeouts, recovery/reinitialization, input protection, filtering/calibration, hardware SPI with an actual slave, and hardware validation. This is a portfolio prototype, not an industrial safety or predictive-maintenance system.
 
-## Publish to your own GitHub
-
-Create a repository named stm32-industrial-condition-monitoring. Upload the extracted contents (including README) and choose visibility intentionally. Add a screenshot or recording from your reproducible run and your saved Wokwi link if you publish it. The included workflow can run tests automatically. No GitHub account or repository was modified.
