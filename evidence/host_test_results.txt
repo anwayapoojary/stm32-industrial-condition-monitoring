@@ -1,0 +1,17 @@
+PASS 1 | CSV header
+PASS 2 | 500 ms scheduler suppresses early sample
+PASS 3 | ADC zero
+PASS 4 | ADC full scale
+PASS 5 | Hysteresis retains alarm in deadband
+PASS 6 | Alarm clears at lower threshold
+PASS 7 | Hysteresis retains normal in deadband
+PASS 8 | One count below upper threshold
+PASS 9 | Alarm sets at upper threshold
+PASS 10 | SPI fault overrides alarm
+PASS 11 | SPI recovery restores alert
+PASS 12 | SPI fault overrides normal
+PASS 13 | SPI recovery restores normal
+PASS 14 | I2C NACK reported as fault (mock)
+PASS 15 | I2C ACK recovery (mock telemetry)
+PASS 16 | Millis rollover scheduling
+16 checks passed

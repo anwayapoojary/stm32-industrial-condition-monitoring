@@ -1,0 +1,6 @@
+Samples: 11
+NORMAL: 3
+ALERT: 5
+FAULT: 3
+Observed sample interval range: 500–500 ms
+CSV value and fault flag checks passed
